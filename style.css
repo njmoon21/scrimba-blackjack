@@ -1,0 +1,107 @@
+:root {
+    --font-noto-sans: "Noto Sans Symbols", sans-serif;
+    --color-gold: rgb(234, 199, 4);
+}
+
+body {
+    background-color: rgb(21, 21, 21);
+    font-family: var(--font-noto-sans);
+    font-size: 12px;
+
+    width: 950px;
+    display: flex;
+    flex-direction: column;
+
+    margin-top: 3%;
+    margin-left: auto;
+    margin-right: auto;
+
+    color: whitesmoke;
+}
+
+#title-main {
+    font-size: 3rem;
+    text-align: center;
+}
+
+.wrapper {
+    border: 2px solid var(--color-gold);
+    border-radius: 0.5rem;
+    padding: 1rem;
+    height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    background-color: rgb(35, 101, 35);
+}
+
+.wrapper-players {
+    display: flex;
+    flex-direction: row;
+}
+
+.player {
+    width: 100%;
+}
+
+.title-players {
+    font-size: 2.25rem;
+    text-align: center;
+    margin: 0.5rem 0 0 0;
+}
+
+#sum-player, #sum-dealer {
+    font-size: 1.25rem;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+.wrapper-cards {
+    height: 140px;
+}
+
+#buttons-game {
+    width: 350px;
+    justify-content: space-evenly;
+    margin-top: 0.5rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.wrapper-buttons {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 2rem;
+}
+
+button {
+    width: 150px;
+    font-family: var(--font-noto-sans);
+    font-weight: 700;
+    font-size: 1.3rem;
+    border-radius: .2rem;
+    
+    background-color: rgb(218, 218, 218);
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: rgb(160, 160, 160);
+}
+
+footer {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+#fixed-img {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+
+    max-width: 25%;
+}
